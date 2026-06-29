@@ -1,0 +1,381 @@
+Call 01
+Selected patient: Kevin Davis - cancel an appointment scheduled for Friday afternoon because he can no longer make it
+
+User said: this call may be recorded for quality and training purposes, but
+AI said: Hi, I need to cancel my appointment scheduled for Friday afternoon. I can’t make it anymore.
+
+User said: Jessica. Hi Jessica. How can I help you today?
+AI said: Hi, this is Kevin Davis. I just want to cancel my appointment this Friday afternoon.
+
+User said: Provide Kevin's date of birth. So I can look up the appointment.
+AI said: Sure, it’s July 1, 1990.
+
+User said: Just to confirm, I love your name is Kevin Davis and your date of birth as July 1st 1990. Is that correct?
+AI said: Yes, that’s correct.
+
+User said: Would you like to use your phone number to look up your record?
+AI said: Yes, it’s (716) 555-3318.
+
+User said: Could you please provide the rest of the phone number? You have on file?
+AI said: I just gave you the full number—(716) 555-3318.
+
+User said: I had your phone number at 716 555-3318 and your date of birth is July 1st 1990. Is that correct?
+AI said: Yes, that’s right.
+
+User said: I can't cancel the appointment right now, but I can make sure our Clinic support team follows up with you. Would you like me to connect you to a live agent?
+AI said: No, thanks. I just want to cancel the appointment now if possible.
+
+User said: I'm unable to cancel the appointment directly right now.
+AI said: Okay, please have the support team follow up with me then. Thanks.
+
+User said: Your request.
+AI said: Thanks for your help. Goodbye.
+
+
+
+
+Call 02
+Selected patient: Sarah Lee - reschedule an existing appointment because her work schedule changed, preferably to an afternoon slot next week
+
+User said: This call may be recorded for quality and training purposes.
+AI said: Hi, this is Sarah Lee. I was hoping to reschedule an existing appointment because my work schedule changed. Is there an afternoon slot available next week? Sorry for the inconvenience!
+
+User said: Am I thinking with Jessica?
+AI said: No, this is Sarah Lee calling. Sorry if there was any confusion!
+
+User said: No problem. Sarah, are you calling for yourself or on behalf of someone else today?
+AI said: I'm calling for myself, thanks!
+
+User said: Please provide your date of birth.
+AI said: Sure, it’s May 30, 1992.
+
+User said: Just to confirm, can you please spell your first, and last name for me?
+AI said: Of course! Sarah, S-A-R-A-H, and Lee, L-E-E.
+
+User said: Would you like to use your phone number to look up your record? If so, please tell me the number you have on file with us if you're not sure. Let me know and we can confirm your name and date of birth again.
+AI said: Yes, please. My number is (716) 555-4477. Thanks!
+
+User said: Go ahead and tell me the phone number. You have on file with us.
+AI said: Sorry, I’m not sure what number you have on file with you. My number is (716) 555-4477.
+
+User said: I have your phone number at 716-555-4477 and your date of birth as May 30th 1992.
+AI said: Perfect, thanks for confirming! Could I please reschedule my appointment to an afternoon slot next week?
+
+User said: I have your date of birth as May 30th 1992.
+AI said: Yes, that’s correct. Sorry, I just wanted to check if you have any afternoon appointments available next week to reschedule mine?
+
+User said: I'm unable to verify your record in the system right now, so I can't access your appointment. I'll connect you to our patient support team for help. Please stay on the line.
+AI said: Okay, no problem. Thanks so much for helping! I'll wait for the patient support team.
+
+User said: Hello, you've reached the pretty good. AI test line, goodbye.
+AI said: Oh, thanks for letting me know. I guess I’ll try calling back later. Sorry for the trouble, and have a great day!
+
+
+
+Call 03
+Selected patient: Lisa Johnson - make a new patient appointment for a routine checkup sometime in the next two weeks
+
+User said: This call may be recorded for quality and training purposes.
+AI said: Hi, um, I’d like to make a new patient appointment for a routine checkup, please.
+
+User said: Please provide your date of birth.
+AI said: Sure, it's September 10, 1994.
+
+User said: Thank you.
+AI said: You're welcome. Could you please let me know when the next available appointment for a routine checkup is? I'd like to book one sometime in the next two weeks.
+
+User said: Consultation for a routine checkup, is that correct?
+AI said: Yes, that's right. A routine checkup.
+
+User said: Do you have a specific provider? You'd like to see or are you open to the first available?
+AI said: I'm open to the first available provider, thank you.
+
+User said: We have openings this week in early next week.
+AI said: Great, um, do you have anything closer to early next week? That works better for me.
+
+User said: Let me check for openings early next week. 1 moment I checked for openings early next week, but nothing is available yet. Would you like to try later in the week or look at the following week instead?
+AI said: Thanks for checking. Um, could I try later in the week instead? That might work better for me.
+
+User said: Would you like me to look for openings later next week or try the week after?
+AI said: Later next week sounds good. Could you please check for openings then?
+
+User said: We have several openings on Thursday, July 9th, would you like a morning or afternoon appointment?
+AI said: Thursday the 9th sounds good. Um, maybe a morning appointment, please?
+
+User said: We have a 10:30 a.m. slot with Abraham.
+AI said: That works for me. I'll take the 10:30 a.m. appointment with Abraham. Thank you.
+
+User said: All set for Thursday, July 9th at 10:30, a.m. with Dr. Bricker at Pivot Point Orthopedics, please bring your photo ID, insurance card, a list of your current medications and any Imaging discs. If you have them
+AI said: Okay, got it. I’ll bring those things. Thank you very much for your help.
+
+User said: You're welcome. You need anything else? Just give us a call. Have a great day.
+AI said: Thanks, you too. Goodbye!
+
+
+Call 04
+Selected patient: Michael Brown - ask whether the office accepts UnitedHealthcare and whether he can schedule a visit if it is accepted
+
+User said: This call may be recorded for quality and training purposes.
+AI said: Hello, this is Michael Brown. I wanted to check if your office accepts UnitedHealthcare insurance?
+
+User said: Please provide the full name and date of birth of the patient. You are calling about.
+AI said: Sure, my name is Michael Brown, and my date of birth is November 2, 1979.
+
+User said: Just to confirm, I have your name as Michael Brown and your date of birth as November 2nd 1979.
+AI said: Yes, that's correct. Could you please let me know if you accept UnitedHealthcare insurance?
+
+User said: Thank you for confirming.
+AI said: You're welcome. Could you also tell me if I can schedule a visit with you if you do accept UnitedHealthcare?
+
+User said: I can help with both questions. Once I have your information, Please spell your first and last name for me
+AI said: Sure, my first name is Michael—M-I-C-H-A-E-L—and my last name is Brown—B-R-O-W-N.
+
+User said: Would you like me to look up your record using your phone number? If so, please provide the number you have on file.
+AI said: Yes, please. My phone number is (716) 555-9012.
+
+User said: Could you prefer please provide the phone number. You have on file with us?
+AI said: I’m not sure what phone number you have on file. The one I’m giving you now is (716) 555-9012. Does that help?
+
+User said: I have your phone number at 716.
+AI said: Okay, thanks. Could you confirm if you accept UnitedHealthcare insurance? I want to be sure before scheduling a visit.
+
+User said: 2, I can't proceed further right now but I can make sure our Clinic support team follows up with you. Would you like me to connect you to our patient support team?
+AI said: No, thanks. I’d just like to know over the phone if you accept UnitedHealthcare before I think about scheduling. Could you double-check that for me?
+
+User said: Pivot Point Orthopedics, welcome new patients, and accepts most insurance plans including United Healthcare if you decide to schedule just let me know.
+AI said: Great, thanks for confirming. Can I go ahead and schedule a visit now?
+
+User said: I can help you schedule a visit.
+AI said: Perfect. What dates do you have available for an appointment?
+
+User said: Right now.
+AI said: Okay, sounds good. Please book me for the earliest available appointment then.
+
+User said: To schedule.
+AI said: Sure, what do you need from me to book it?
+
+User said: Is available now. I'll connect you to a live agent who can help you schedule your visit.
+AI said: That works for me. Thanks for your help!
+
+User said: Hello, you've reached the pretty good. AI test line, goodbye.
+AI said: Thanks again. Have a good day!
+
+
+
+Call 05
+Selected patient: Daniel Garcia - ask for a follow-up appointment after a recent visit because his symptoms have improved but he wants to check in
+
+User said: This call may be recorded for quality and training purposes.
+AI said: Hi, I'm Daniel Garcia. I wanted to schedule a follow-up appointment after my recent visit since my symptoms have improved but I’d like to check in. Can you help me with that?
+
+User said: Please provide the full name and date of birth of the patient. You are calling about.
+AI said: Sure, it's Daniel Garcia, and my date of birth is April 9, 1993.
+
+User said: Just to confirm, I have your name is Daniel Garcia and your date of birth as April 9th.
+AI said: Yeah, that’s right.
+
+User said: Name for me, could you please spell your first and last name for me?
+AI said: Sure, it's D-a-n-i-e-l G-a-r-c-i-a.
+
+User said: Would you like to use your phone number to look up your record if so, please provide the number you have on file with us.
+AI said: Yeah, that works. My phone number is (716) 555-8033.
+
+User said: Please tell me the phone number. You have on file with us.
+AI said: It’s (716) 555-8033.
+
+User said: Number is 716-555-8033 and your date of birth is April 9th, 1993.
+AI said: That’s correct. Thanks for confirming. So, about the follow-up appointment—do you have any openings coming up?
+
+User said: Can you please confirm your date of birth?
+AI said: Sure, it’s April 9, 1993.
+
+User said: I can't proceed further right now but I can make sure our Clinic support team follows up with you. Please stay on the line while I document your request.
+AI said: Okay, that sounds good. I’ll stay on the line.
+
+User said: Connecting you to a representative.
+AI said: Thanks for your help. I’ll wait for the representative.
+
+User said: Hello, you've reached the pretty good. AI test line, goodbye.
+AI said: Alright, thanks for your time. Have a good one!
+
+
+
+Call 06
+Selected patient: Jessica Moore - ask whether weekend appointments are available and, if not, ask about the earliest morning appointment
+
+User said: This call may be recorded for quality and training purposes.
+AI said: Hi, I'm calling to check if you have any weekend appointments available?
+
+User said: Can you please provide your date of birth?
+AI said: Sure, it's December 25, 1987.
+
+User said: Thanks, what type of appointment are you looking to book? Is this for a new patient consultation, a follow-up, a routine office visit or something else.
+AI said: It's for a routine office visit.
+
+User said: Do you have a preferred provider or are you open to seeing any available provider?
+AI said: I'm open to seeing any available provider. Thanks!
+
+User said: Let me check for the next available weekend.
+AI said: Okay, thanks. I'll wait.
+
+User said: you look, you already have a routine office visit booked
+AI said: Oh, I didn’t realize that. Since I already have an appointment, could you tell me what time it is? If it's not on a weekend, do you have any early morning slots available?
+
+User said: Your existing appointment.
+AI said: Could you please tell me the date and time of that appointment?
+
+User said: I don't have access to your current appointment details. I recommend contacting the clinic directly for that information or I can transfer you to a live representative who can assist
+AI said: Oh, I’m already talking to someone at the clinic. Since you can’t check that for me, can you at least tell me the earliest morning appointment you have available?
+
+User said: I understand if you need help rescheduling or canceling, your appointment just let me know otherwise you can continue speaking with the clinic staff.
+AI said: Thanks, but I just want to see if there’s an earlier morning slot available before my existing appointment. Could you check that for me?
+
+User said: To view your current appointment details or search for earlier slots. Without that information. The clinic staff you're speaking with can check for earlier morning openings and help you reschedule if needed
+AI said: Okay, I get it. Thanks for trying to help. Could you connect me with someone who can check the schedule?
+
+User said: All right. Do you need anything else? Just let me know. Have a great day. You're welcome, take care.
+AI said: No, that’s all for now. Thanks for your help. Have a good day!
+
+
+
+Call 07
+Selected patient: David Wilson - ask about the office hours, location, and whether parking is available
+
+User said: This call may be recorded for quality and training purposes.
+AI said: Hello, this is David Wilson. I wanted to ask about your office hours, location, and if there's parking available.
+
+User said: Our clinic is open Monday through Friday hours are 9:00 a.m. to 4:00 p.m. on Monday, Tuesday and Thursday, 12:00 p.m. to 7:00 p.m. on, Wednesday and 9 a.m. to 12:00 p.m. on Friday.
+AI said: Okay, and where is your clinic located?
+
+User said: Free patient. Is there anything else? I can help you with today?
+AI said: Yes, is there parking available at the clinic?
+
+User said: Yes, there is free patient parking available in the surface lot in front of the building.
+AI said: Great, thanks for the info. That’s all I needed. Appreciate your help. Goodbye.
+
+User said: Have a great day.
+AI said: You too. Goodbye.
+
+
+
+Call 08
+Selected patient: John Smith - schedule an appointment for a mild cough that has lasted a few days, preferably sometime next week
+
+User said: This call may be recorded for quality and training purposes.
+AI said: Hi, I'd like to schedule an appointment for a mild cough that's been going on for a few days, preferably sometime next week.
+
+User said: Am I speaking with Jessica?
+AI said: No, this is John Smith. I'd like to schedule an appointment.
+
+User said: Please provide the full name and date of birth of the patient needing the appointment.
+AI said: Sure, it's John Smith, March 15, 1996.
+
+User said: Just to confirm, can you please spell your first, and last name for me?
+AI said: Sure, it's J-O-H-N S-M-I-T-H.
+
+User said: Would you like to use your phone number to look up your record if so, please provide the number you have on file with us.
+AI said: Yeah, it's (716) 555-1234.
+
+User said: Your phone number at 716-555-1234 and your date of birth as March 15th 1996. Is that correct?
+AI said: Yes, that's correct.
+
+User said: I can't schedule the appointment right now, but I can connect you to our patient support team for help.
+AI said: I'd rather try to schedule it now if possible. Can you check again?
+
+User said: Hello, you've reached the pretty good. AI test line, goodbye.
+AI said: Alright, thanks for your help. Have a good day!
+
+
+
+
+Call 09
+Selected patient: Emily Carter - request a refill for blood pressure medication because she is running low and wants it sent to her usual pharmacy
+
+User said: This call may be recorded for quality and training purposes.
+AI said: Hi, this is Emily Carter. I need to request a refill for my blood pressure medication. Could you help me with that?
+
+User said: Jessica. Hi Jessica. How can I help you today?
+AI said: Hi Jessica, I’m actually calling to request a refill for my blood pressure medication. Could you get that started for me?
+
+User said: Could you please provide your date of birth?
+AI said: Sure, it’s August 21, 1988.
+
+User said: Which blood pressure medication would you like refilled today?
+AI said: I need a refill for lisinopril.
+
+User said: How many days of lisinopril do you have left? If you are already out, just let me know.
+AI said: I’m running low, maybe enough for about a week.
+
+User said: Got it.
+AI said: Great, please send the refill to my usual pharmacy.
+
+User said: I have your number as 2183002871. Is that correct?
+AI said: Actually, my number is (716) 555-2389.
+
+User said: Updating that. Is there anything else? You'd like the team to know about your refill request, for example, any symptoms or concerns?
+AI said: No, nothing else. Just the refill, please.
+
+User said: 1 moment, while I get your license in April, refill, request started,
+AI said: Thanks, I appreciate it.
+
+User said: If, you know, the address City or any details like cross streets or nearby stores, that would help too. If you have their phone or fax number, please share that as well.
+AI said: It’s the CVS on Main Street, near the grocery store. I don’t have the phone or fax number handy.
+
+User said: Do you know the city and state for the CVS on Main Street? If you have the street address or zip code that would help to
+AI said: Yeah, it’s in Buffalo, New York. The zip code is 14202.
+
+User said: There are a few CVS locations in Buffalo. Do you know the Cross Street ZIP code, or any other details? For example, is it inside a Target?
+AI said: It’s not inside a Target. It’s the one near Elmwood Avenue.
+
+User said: Pizza Hut.
+AI said: Yes, that’s the one near Pizza Hut. Thanks for confirming.
+
+User said: Kenmore Avenue, or Kensington Avenue or do you know the ZIP code?
+AI said: The pharmacy is near Kenmore Avenue.
+
+User said: Great. I found a CVS near Kenmore Avenue.
+AI said: That sounds like the right one. Thanks.
+
+User said: 14223.
+AI said: That’s correct, 14223.
+
+User said: The birthday doesn't match our records but for demo purposes, I'll accept it. I started your refill request for your blood pressure medication. Our Clinic support team will review it and get back to you as soon as they can.
+AI said: Okay, got it. Thanks for your help.
+
+User said: You're welcome, your refill request is in progress and the team will contact you soon.
+AI said: Thanks again. Have a good day.
+
+
+
+Call 10
+Selected patient: Amy Miller - ask about a prescription refill and confirm which pharmacy it should be sent to
+
+User said: This call may be recorded for quality and training purposes, but Espanol.
+AI said: Hi, this is Amy Miller. I wanted to check on a prescription refill and make sure it’s going to the right pharmacy. Can you help me with that?
+
+User said: I am I speaking with Jessica,
+AI said: No, this is Amy Miller. I called about my prescription refill, please.
+
+User said: Thanks, Amy. Are you calling to request a refill for yourself or for someone else?
+AI said: It’s for me, Amy Miller. Could you please check on it?
+
+User said: Please provide your date of birth.
+AI said: Sure, it’s June 12, 1998.
+
+User said: Just to confirm, could you please spell your first and last name for me?
+AI said: Yeah, it’s A-M-Y M-I-L-L-E-R.
+
+User said: Would you like to use your phone number to look up your record?
+AI said: Yes, my number is (716) 555-4902.
+
+User said: Which would you prefer? Please tell me the phone number. You have on file with us.
+AI said: I think the best number to use is (716) 555-4902. That’s my current one.
+
+User said: I have your phone number at 716-555-4902.
+AI said: Yeah, that’s right. Thanks for checking.
+
+User said: I can't receive further right now but I can make sure our Clinic support team follows up with you.
+AI said: Okay, that works. Could you please make sure they check which pharmacy my prescription refill is sent to? I’m not sure which one you have on file.
+
+User said: Connecting you to a representative. Please. Wait. Hello.
+AI said: Hi, thanks for taking my call. I just want to confirm the pharmacy for my prescription refill, please.
